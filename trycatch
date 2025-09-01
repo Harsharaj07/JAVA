@@ -1,0 +1,26 @@
+class Ex {
+    void checkExceptions() {
+        try {
+            int a = 10;
+            int b = 0;
+            int result = a / b;
+
+            String str = null;
+            System.out.println(str.length());
+        } 
+        catch (ArithmeticException e) {
+            System.out.println("Arithmetic Exception: " + e.getMessage());
+        } 
+        catch (NullPointerException e) {
+            System.out.println("Null Pointer Exception: " + e.getMessage());
+        } 
+        catch (Exception e) {
+            System.out.println("General Exception: " + e.getMessage());
+        }
+    }
+
+    public static void main(String[] args) {
+        Ex obj = new Ex();
+        obj.checkExceptions();
+    }
+}
